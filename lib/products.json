@@ -1,0 +1,2206 @@
+{
+  "apis": [
+    {
+      "name": "Cefixime Axetil USP/BP/EP",
+      "cas": "125110-14-7 (Cefixime); Axetil form varies",
+      "hs": "2941.90",
+      "note": "Cephalosporin antibiotic"
+    },
+    {
+      "name": "Cefuroxime Axetil USP/BP/EP (Amorphous & Crystalline)",
+      "cas": "64544-07-6",
+      "hs": "2941.90",
+      "note": "Cephalosporin antibiotic"
+    },
+    {
+      "name": "Cefdinir USP/JP",
+      "cas": "91832-40-5",
+      "hs": "2941.90",
+      "note": "Cephalosporin antibiotic"
+    },
+    {
+      "name": "Cefpodoxime Proxetil USP/BP/EP",
+      "cas": "87239-81-4",
+      "hs": "2941.90",
+      "note": "Cephalosporin antibiotic"
+    },
+    {
+      "name": "Ceftibuten INN",
+      "cas": "97519-39-6",
+      "hs": "2941.90",
+      "note": "Cephalosporin antibiotic"
+    },
+    {
+      "name": "Cefadroxil Monohydrate USP/BP/EP",
+      "cas": "66592-87-8",
+      "hs": "2941.90",
+      "note": "Cephalosporin antibiotic"
+    },
+    {
+      "name": "Cefradine USP/BP/EP",
+      "cas": "38821-53-3",
+      "hs": "2941.90",
+      "note": "Cephalosporin antibiotic"
+    },
+    {
+      "name": "Cefotaxime Sodium USP/BP/EP",
+      "cas": "64485-93-4",
+      "hs": "2941.90",
+      "note": "Cephalosporin antibiotic"
+    },
+    {
+      "name": "Ceftriaxone Sodium USP/BP/EP",
+      "cas": "104376-79-6",
+      "hs": "2941.90",
+      "note": "Cephalosporin antibiotic"
+    },
+    {
+      "name": "Ceftriaxone Sodium + Sulbactam Sodium USP/BP",
+      "cas": "104376-79-6 + 69388-84-7",
+      "hs": "2941.90",
+      "note": "Combination antibiotic"
+    },
+    {
+      "name": "Cefepime Hydrochloride USP/BP/EP",
+      "cas": "123171-59-5",
+      "hs": "2941.90",
+      "note": "Cephalosporin antibiotic"
+    },
+    {
+      "name": "Cefepime + Arginine USP",
+      "cas": "123171-59-5 + 74-79-3",
+      "hs": "2941.90",
+      "note": "Combination"
+    },
+    {
+      "name": "Cefoperazone Sodium USP/BP/EP",
+      "cas": "62893-20-3",
+      "hs": "2941.90",
+      "note": "Cephalosporin antibiotic"
+    },
+    {
+      "name": "Ceftaroline Fosamil + L-Arginine Inhouse",
+      "cas": "400827-46-5",
+      "hs": "2941.90",
+      "note": "Cephalosporin antibiotic"
+    },
+    {
+      "name": "Ceftazidime + Avibactam",
+      "cas": "78439-06-2 + 1192500-31-4",
+      "hs": "2941.90",
+      "note": "Combination antibiotic"
+    },
+    {
+      "name": "Ceftiofur Hydrochloride USP",
+      "cas": "103980-44-5",
+      "hs": "2941.90",
+      "note": "Veterinary cephalosporin"
+    },
+    {
+      "name": "Cefquinome Sulfate EP",
+      "cas": "118443-89-3",
+      "hs": "2941.90",
+      "note": "Veterinary cephalosporin"
+    },
+    {
+      "name": "Amoxicillin Trihydrate USP/BP/EP",
+      "cas": "61336-70-7",
+      "hs": "2941.10",
+      "note": "Penicillin antibiotic"
+    },
+    {
+      "name": "Benzylpenicillin Sodium USP/BP/EP",
+      "cas": "69-57-8",
+      "hs": "2941.10",
+      "note": "Penicillin antibiotic"
+    },
+    {
+      "name": "Azithromycin Dihydrate USP/BP/EP",
+      "cas": "117772-70-0",
+      "hs": "2941.50",
+      "note": "Macrolide antibiotic"
+    },
+    {
+      "name": "Clarithromycin USP/BP/EP",
+      "cas": "81103-11-9",
+      "hs": "2941.50",
+      "note": "Macrolide antibiotic"
+    },
+    {
+      "name": "Erythromycin Lactobionate USP/BP",
+      "cas": "3847-29-8",
+      "hs": "2941.50",
+      "note": "Macrolide antibiotic"
+    },
+    {
+      "name": "Tylosin Tartrate USP",
+      "cas": "74610-55-2",
+      "hs": "2941.90",
+      "note": "Veterinary macrolide"
+    },
+    {
+      "name": "Ciprofloxacin Hydrochloride USP/BP/EP",
+      "cas": "86393-32-0",
+      "hs": "2941.90",
+      "note": "Fluoroquinolone"
+    },
+    {
+      "name": "Levofloxacin Hemihydrate USP/BP/EP",
+      "cas": "138199-71-0",
+      "hs": "2941.90",
+      "note": "Fluoroquinolone"
+    },
+    {
+      "name": "Moxifloxacin Hydrochloride USP/BP/EP",
+      "cas": "186826-86-8",
+      "hs": "2941.90",
+      "note": "Fluoroquinolone"
+    },
+    {
+      "name": "Metronidazole USP/BP/EP",
+      "cas": "443-48-1",
+      "hs": "2933.29",
+      "note": "Nitroimidazole"
+    },
+    {
+      "name": "Chloramphenicol USP/BP/EP",
+      "cas": "56-75-7",
+      "hs": "2941.40",
+      "note": "Antibiotic"
+    },
+    {
+      "name": "Rifampicin USP/BP/EP",
+      "cas": "13292-46-1",
+      "hs": "2941.90",
+      "note": "Antibiotic (TB)"
+    },
+    {
+      "name": "Fusidic Acid BP/EP",
+      "cas": "6990-06-3",
+      "hs": "2941.90",
+      "note": "Antibiotic"
+    },
+    {
+      "name": "Mupirocin USP/BP",
+      "cas": "12650-69-0",
+      "hs": "2941.90",
+      "note": "Topical antibiotic"
+    },
+    {
+      "name": "Gentamicin Sulfate USP/BP/EP",
+      "cas": "1405-41-0",
+      "hs": "2941.90",
+      "note": "Aminoglycoside"
+    },
+    {
+      "name": "Diclofenac Sodium USP/BP/EP",
+      "cas": "15307-79-6",
+      "hs": "2933.99",
+      "note": "NSAID"
+    },
+    {
+      "name": "Aceclofenac BP/EP",
+      "cas": "89796-99-6",
+      "hs": "2933.99",
+      "note": "NSAID"
+    },
+    {
+      "name": "Meloxicam USP/BP/EP",
+      "cas": "71125-38-7",
+      "hs": "2934.99",
+      "note": "NSAID"
+    },
+    {
+      "name": "Ketoprofen USP/BP/EP",
+      "cas": "22071-15-4",
+      "hs": "2918.99",
+      "note": "NSAID"
+    },
+    {
+      "name": "Flunixin Meglumine USP",
+      "cas": "42461-84-7",
+      "hs": "2933.99",
+      "note": "Veterinary NSAID"
+    },
+    {
+      "name": "Tolfenamic Acid BP/EP",
+      "cas": "13710-19-5",
+      "hs": "2922.49",
+      "note": "NSAID"
+    },
+    {
+      "name": "Carprofen USP",
+      "cas": "53716-49-7",
+      "hs": "2933.99",
+      "note": "NSAID"
+    },
+    {
+      "name": "Firocoxib USP",
+      "cas": "189954-96-9",
+      "hs": "2934.99",
+      "note": "NSAID (COX-2)"
+    },
+    {
+      "name": "Piroxicam USP/BP/EP",
+      "cas": "36322-90-4",
+      "hs": "2934.99",
+      "note": "NSAID"
+    },
+    {
+      "name": "Acetylsalicylic Acid USP/BP/EP",
+      "cas": "50-78-2",
+      "hs": "2918.22",
+      "note": "NSAID (Aspirin)"
+    },
+    {
+      "name": "Methylprednisolone USP/BP/EP",
+      "cas": "83-43-2",
+      "hs": "2937.22",
+      "note": "Corticosteroid"
+    },
+    {
+      "name": "Prednisone USP/BP/EP",
+      "cas": "53-03-2",
+      "hs": "2937.22",
+      "note": "Corticosteroid"
+    },
+    {
+      "name": "Dexamethasone USP/BP/EP",
+      "cas": "50-02-2",
+      "hs": "2937.22",
+      "note": "Corticosteroid"
+    },
+    {
+      "name": "Triamcinolone Acetonide USP/BP/EP",
+      "cas": "76-25-5",
+      "hs": "2937.22",
+      "note": "Corticosteroid"
+    },
+    {
+      "name": "Budesonide USP/BP/EP",
+      "cas": "51333-22-3",
+      "hs": "2937.22",
+      "note": "Corticosteroid"
+    },
+    {
+      "name": "Beclometasone Dipropionate BP/EP",
+      "cas": "5534-09-8",
+      "hs": "2937.22",
+      "note": "Corticosteroid"
+    },
+    {
+      "name": "Fluticasone Propionate USP/BP/EP",
+      "cas": "80474-14-2",
+      "hs": "2937.22",
+      "note": "Corticosteroid"
+    },
+    {
+      "name": "Fluocinolone Acetonide USP/BP",
+      "cas": "67-73-2",
+      "hs": "2937.22",
+      "note": "Corticosteroid"
+    },
+    {
+      "name": "Hydrocortisone Acetate USP/BP/EP",
+      "cas": "50-03-3",
+      "hs": "2937.21",
+      "note": "Corticosteroid"
+    },
+    {
+      "name": "Hydrocortisone Butyrate BP/EP",
+      "cas": "13609-67-1",
+      "hs": "2937.21",
+      "note": "Corticosteroid"
+    },
+    {
+      "name": "Mometasone Furoate USP/BP/EP",
+      "cas": "83919-23-7",
+      "hs": "2937.22",
+      "note": "Corticosteroid"
+    },
+    {
+      "name": "Clobetasol Propionate USP/BP/EP",
+      "cas": "25122-46-7",
+      "hs": "2937.22",
+      "note": "Corticosteroid"
+    },
+    {
+      "name": "Terbinafine Hydrochloride USP/BP/EP",
+      "cas": "78628-80-5",
+      "hs": "2933.99",
+      "note": "Antifungal"
+    },
+    {
+      "name": "Voriconazole USP/BP/EP",
+      "cas": "137234-62-9",
+      "hs": "2933.99",
+      "note": "Antifungal"
+    },
+    {
+      "name": "Ketoconazole USP/BP/EP",
+      "cas": "65277-42-1",
+      "hs": "2933.59",
+      "note": "Antifungal"
+    },
+    {
+      "name": "Acyclovir USP/BP/EP",
+      "cas": "59277-89-3",
+      "hs": "2933.59",
+      "note": "Antiviral"
+    },
+    {
+      "name": "Albendazole USP/BP/EP",
+      "cas": "54965-21-8",
+      "hs": "2933.99",
+      "note": "Anthelmintic"
+    },
+    {
+      "name": "Fenbendazole USP",
+      "cas": "43210-67-9",
+      "hs": "2933.99",
+      "note": "Anthelmintic"
+    },
+    {
+      "name": "Ivermectin USP/BP/EP",
+      "cas": "70288-86-7",
+      "hs": "2932.20",
+      "note": "Antiparasitic"
+    },
+    {
+      "name": "Praziquantel USP/BP/EP",
+      "cas": "55268-74-1",
+      "hs": "2933.39",
+      "note": "Anthelmintic"
+    },
+    {
+      "name": "Triclabendazole USP",
+      "cas": "68786-66-3",
+      "hs": "2933.99",
+      "note": "Anthelmintic"
+    },
+    {
+      "name": "Diethylcarbamazine Citrate USP/BP",
+      "cas": "1642-54-2",
+      "hs": "2921.19",
+      "note": "Anthelmintic"
+    },
+    {
+      "name": "Losartan Potassium USP/BP/EP",
+      "cas": "124750-99-8",
+      "hs": "2933.99",
+      "note": "ARB"
+    },
+    {
+      "name": "Telmisartan USP/BP/EP",
+      "cas": "144701-48-4",
+      "hs": "2933.99",
+      "note": "ARB"
+    },
+    {
+      "name": "Valsartan USP/BP/EP",
+      "cas": "137862-53-4",
+      "hs": "2933.99",
+      "note": "ARB"
+    },
+    {
+      "name": "Irbesartan USP/BP/EP",
+      "cas": "138402-11-6",
+      "hs": "2933.99",
+      "note": "ARB"
+    },
+    {
+      "name": "Candesartan Cilexetil USP/BP/EP",
+      "cas": "145040-37-5",
+      "hs": "2933.99",
+      "note": "ARB"
+    },
+    {
+      "name": "Olmesartan Medoxomil USP/BP/EP",
+      "cas": "144689-63-4",
+      "hs": "2933.99",
+      "note": "ARB"
+    },
+    {
+      "name": "Amlodipine Besylate USP/BP/EP",
+      "cas": "111470-99-6",
+      "hs": "2933.39",
+      "note": "Calcium channel blocker"
+    },
+    {
+      "name": "Cilnidipine IP",
+      "cas": "132203-70-4",
+      "hs": "2933.39",
+      "note": "Calcium channel blocker"
+    },
+    {
+      "name": "Ranolazine USP",
+      "cas": "95635-55-5",
+      "hs": "2933.99",
+      "note": "Antianginal"
+    },
+    {
+      "name": "Sacubitril USP + Valsartan USP/BP/EP",
+      "cas": "149709-62-6 + 137862-53-4",
+      "hs": "2933.99",
+      "note": "ARNI combination"
+    },
+    {
+      "name": "Clopidogrel Bisulfate USP/BP/EP",
+      "cas": "120202-66-6",
+      "hs": "2933.99",
+      "note": "Antiplatelet"
+    },
+    {
+      "name": "Ticagrelor USP",
+      "cas": "274693-27-5",
+      "hs": "2933.99",
+      "note": "Antiplatelet"
+    },
+    {
+      "name": "Rivaroxaban USP/EP",
+      "cas": "366789-02-8",
+      "hs": "2934.99",
+      "note": "Anticoagulant (DOAC)"
+    },
+    {
+      "name": "Trimetazidine Dihydrochloride BP",
+      "cas": "13171-25-0",
+      "hs": "2933.39",
+      "note": "Antianginal"
+    },
+    {
+      "name": "Atorvastatin Calcium USP",
+      "cas": "134523-00-5",
+      "hs": "2933.99",
+      "note": "Statin"
+    },
+    {
+      "name": "Rosuvastatin Calcium USP",
+      "cas": "147098-20-2",
+      "hs": "2935.00",
+      "note": "Statin"
+    },
+    {
+      "name": "Metformin Hydrochloride USP/BP/EP",
+      "cas": "1115-70-4",
+      "hs": "2925.29",
+      "note": "Biguanide"
+    },
+    {
+      "name": "Sitagliptin USP",
+      "cas": "486460-32-6",
+      "hs": "2933.59",
+      "note": "DPP-4 inhibitor"
+    },
+    {
+      "name": "Vildagliptin Phosphate Monohydrate USP",
+      "cas": "834157-56-3",
+      "hs": "2933.59",
+      "note": "DPP-4 inhibitor"
+    },
+    {
+      "name": "Empagliflozin USP",
+      "cas": "864070-44-0",
+      "hs": "2934.99",
+      "note": "SGLT2 inhibitor"
+    },
+    {
+      "name": "Dapagliflozin Propanediol Monohydrate USP",
+      "cas": "960404-48-2",
+      "hs": "2934.99",
+      "note": "SGLT2 inhibitor"
+    },
+    {
+      "name": "Omeprazole USP/BP/EP",
+      "cas": "73590-58-6",
+      "hs": "2933.39",
+      "note": "PPI"
+    },
+    {
+      "name": "Esomeprazole Magnesium Trihydrate USP/BP/EP",
+      "cas": "217087-09-7",
+      "hs": "2933.39",
+      "note": "PPI"
+    },
+    {
+      "name": "Rabeprazole Sodium USP/BP/EP",
+      "cas": "117976-90-6",
+      "hs": "2933.39",
+      "note": "PPI"
+    },
+    {
+      "name": "Domperidone BP/USP",
+      "cas": "57808-66-9",
+      "hs": "2933.39",
+      "note": "Prokinetic"
+    },
+    {
+      "name": "Mosapride",
+      "cas": "112885-41-3",
+      "hs": "2933.39",
+      "note": "Prokinetic"
+    },
+    {
+      "name": "Itopride BP",
+      "cas": "122898-67-3",
+      "hs": "2933.39",
+      "note": "Prokinetic"
+    },
+    {
+      "name": "Sucralfate BP",
+      "cas": "54182-58-0",
+      "hs": "2940.00",
+      "note": "Antiulcer"
+    },
+    {
+      "name": "Theophylline USP/BP/EP",
+      "cas": "58-55-9",
+      "hs": "2939.59",
+      "note": "Bronchodilator"
+    },
+    {
+      "name": "Doxofylline USP",
+      "cas": "69975-86-6",
+      "hs": "2939.59",
+      "note": "Bronchodilator"
+    },
+    {
+      "name": "Salbutamol Sulfate USP/BP/EP",
+      "cas": "51022-70-9",
+      "hs": "2922.50",
+      "note": "Beta-2 agonist"
+    },
+    {
+      "name": "Terbutaline Sulfate USP/BP/EP",
+      "cas": "23031-32-5",
+      "hs": "2922.50",
+      "note": "Beta-2 agonist"
+    },
+    {
+      "name": "Ambroxol Hydrochloride USP/BP/EP",
+      "cas": "23828-92-4",
+      "hs": "2922.19",
+      "note": "Mucolytic"
+    },
+    {
+      "name": "Chlorpheniramine Maleate USP/BP/EP",
+      "cas": "113-92-8",
+      "hs": "2933.39",
+      "note": "Antihistamine"
+    },
+    {
+      "name": "Escitalopram Oxalate USP/BP/EP",
+      "cas": "219861-08-2",
+      "hs": "2933.99",
+      "note": "SSRI antidepressant"
+    },
+    {
+      "name": "Duloxetine Hydrochloride USP/BP/EP",
+      "cas": "136434-34-9",
+      "hs": "2934.99",
+      "note": "SNRI antidepressant"
+    },
+    {
+      "name": "Quetiapine Fumarate USP/BP/EP",
+      "cas": "111974-72-2",
+      "hs": "2933.99",
+      "note": "Atypical antipsychotic"
+    },
+    {
+      "name": "Risperidone USP/BP/EP",
+      "cas": "106266-06-2",
+      "hs": "2933.99",
+      "note": "Atypical antipsychotic"
+    },
+    {
+      "name": "Aripiprazole USP/BP/EP",
+      "cas": "129722-12-9",
+      "hs": "2933.99",
+      "note": "Atypical antipsychotic"
+    },
+    {
+      "name": "Carbamazepine USP/BP/EP",
+      "cas": "298-46-4",
+      "hs": "2933.99",
+      "note": "Anticonvulsant"
+    },
+    {
+      "name": "Valproic Acid USP/BP/EP",
+      "cas": "99-66-1",
+      "hs": "2915.90",
+      "note": "Anticonvulsant"
+    },
+    {
+      "name": "Sodium Valproate USP/BP/EP",
+      "cas": "1069-66-5",
+      "hs": "2915.90",
+      "note": "Anticonvulsant"
+    },
+    {
+      "name": "Magnesium Valproate EP",
+      "cas": "62948-91-8",
+      "hs": "2915.90",
+      "note": "Anticonvulsant"
+    },
+    {
+      "name": "Brivaracetam USP",
+      "cas": "357336-20-0",
+      "hs": "2933.99",
+      "note": "Anticonvulsant"
+    },
+    {
+      "name": "Donepezil Hydrochloride USP/BP/EP",
+      "cas": "120011-70-3",
+      "hs": "2933.39",
+      "note": "AChE inhibitor (Alzheimer)"
+    },
+    {
+      "name": "Pregabalin USP/BP/EP",
+      "cas": "148553-50-8",
+      "hs": "2922.49",
+      "note": "Anticonvulsant / Neuropathic pain"
+    },
+    {
+      "name": "Lidocaine Base USP/BP/EP",
+      "cas": "137-58-6",
+      "hs": "2922.49",
+      "note": "Local anesthetic"
+    },
+    {
+      "name": "Lidocaine Hydrochloride USP/BP/EP",
+      "cas": "73-78-9 / 6108-05-0",
+      "hs": "2922.49",
+      "note": "Local anesthetic"
+    },
+    {
+      "name": "Progesterone USP/BP/EP",
+      "cas": "57-83-0",
+      "hs": "2937.23",
+      "note": "Progestogen"
+    },
+    {
+      "name": "Dydrogesterone BP/EP",
+      "cas": "152-62-5",
+      "hs": "2937.23",
+      "note": "Progestogen"
+    },
+    {
+      "name": "Testosterone Base USP/BP/EP",
+      "cas": "58-22-0",
+      "hs": "2937.29",
+      "note": "Androgen"
+    },
+    {
+      "name": "Testosterone Undecanoate USP/BP/EP",
+      "cas": "5949-44-0",
+      "hs": "2937.29",
+      "note": "Androgen"
+    },
+    {
+      "name": "Human Chorionic Gonadotropin USP/EP",
+      "cas": "9002-61-3",
+      "hs": "3002.12",
+      "note": "Hormone (biological)"
+    },
+    {
+      "name": "Somatropin USP/EP",
+      "cas": "12629-01-5",
+      "hs": "3002.12",
+      "note": "Growth hormone (biological)"
+    },
+    {
+      "name": "Levothyroxine Sodium USP/BP/EP",
+      "cas": "55-03-8",
+      "hs": "2937.90",
+      "note": "Thyroid hormone"
+    },
+    {
+      "name": "Desmopressin Acetate USP/BP/EP",
+      "cas": "62288-83-9",
+      "hs": "2937.19",
+      "note": "Vasopressin analogue"
+    },
+    {
+      "name": "Imatinib Mesylate USP",
+      "cas": "220127-57-1",
+      "hs": "2933.99",
+      "note": "Tyrosine kinase inhibitor"
+    },
+    {
+      "name": "Gefitinib USP",
+      "cas": "184475-35-2",
+      "hs": "2933.99",
+      "note": "EGFR TKI"
+    },
+    {
+      "name": "Erlotinib Hydrochloride USP",
+      "cas": "183319-69-9",
+      "hs": "2933.99",
+      "note": "EGFR TKI"
+    },
+    {
+      "name": "Dasatinib Monohydrate USP",
+      "cas": "863127-77-9",
+      "hs": "2933.99",
+      "note": "BCR-ABL TKI"
+    },
+    {
+      "name": "Nilotinib Hydrochloride Monohydrate USP",
+      "cas": "923288-90-8",
+      "hs": "2933.99",
+      "note": "BCR-ABL TKI"
+    },
+    {
+      "name": "Sunitinib Malate USP",
+      "cas": "341031-54-7",
+      "hs": "2933.99",
+      "note": "Multi-kinase inhibitor"
+    },
+    {
+      "name": "Capecitabine USP/BP",
+      "cas": "154361-50-9",
+      "hs": "2934.99",
+      "note": "Antimetabolite (chemo)"
+    },
+    {
+      "name": "Latanoprost USP",
+      "cas": "130209-82-4",
+      "hs": "2937.50",
+      "note": "Prostaglandin analogue"
+    },
+    {
+      "name": "Travoprost USP",
+      "cas": "157283-68-6",
+      "hs": "2937.50",
+      "note": "Prostaglandin analogue"
+    },
+    {
+      "name": "Bimatoprost USP",
+      "cas": "155206-00-1",
+      "hs": "2937.50",
+      "note": "Prostaglandin analogue"
+    },
+    {
+      "name": "Tamsulosin Hydrochloride USP/BP/EP",
+      "cas": "106463-17-4",
+      "hs": "2934.99",
+      "note": "Alpha-blocker"
+    },
+    {
+      "name": "Solifenacin Succinate USP",
+      "cas": "242478-38-2",
+      "hs": "2933.99",
+      "note": "Antimuscarinic"
+    },
+    {
+      "name": "Mirabegron USP",
+      "cas": "223673-61-8",
+      "hs": "2933.99",
+      "note": "Beta-3 agonist"
+    },
+    {
+      "name": "Febuxostat USP",
+      "cas": "144060-53-7",
+      "hs": "2933.99",
+      "note": "Xanthine oxidase inhibitor (Gout)"
+    },
+    {
+      "name": "Levocarnitine USP/EP",
+      "cas": "541-15-1",
+      "hs": "2923.90",
+      "note": "Carnitine deficiency"
+    },
+    {
+      "name": "Sildenafil Citrate USP/BP/EP",
+      "cas": "171599-83-0",
+      "hs": "2933.59",
+      "note": "PDE5 inhibitor"
+    },
+    {
+      "name": "Tadalafil USP/BP/EP",
+      "cas": "171596-29-5",
+      "hs": "2933.59",
+      "note": "PDE5 inhibitor"
+    },
+    {
+      "name": "Tranexamic Acid USP/BP/EP",
+      "cas": "1197-18-8",
+      "hs": "2922.49",
+      "note": "Antifibrinolytic"
+    },
+    {
+      "name": "Eltrombopag Olamine USP",
+      "cas": "496775-62-3",
+      "hs": "2933.99",
+      "note": "TPO receptor agonist"
+    },
+    {
+      "name": "Tulathromycin USP",
+      "cas": "217500-96-4",
+      "hs": "2941.90",
+      "note": "Veterinary macrolide"
+    },
+    {
+      "name": "Amprolium Hydrochloride USP",
+      "cas": "137-88-2",
+      "hs": "2933.39",
+      "note": "Veterinary anticoccidial"
+    },
+    {
+      "name": "Toltrazuril EP",
+      "cas": "69004-03-1",
+      "hs": "2933.99",
+      "note": "Veterinary anticoccidial"
+    },
+    {
+      "name": "Diosmin EP",
+      "cas": "520-27-4",
+      "hs": "2932.99",
+      "note": "Venotonic / Flavonoid"
+    },
+    {
+      "name": "Hesperidin EP",
+      "cas": "520-26-3",
+      "hs": "2932.99",
+      "note": "Venotonic / Flavonoid"
+    },
+    {
+      "name": "Methyl Hesperidin EP",
+      "cas": "11013-97-1",
+      "hs": "2932.99",
+      "note": "Flavonoid derivative"
+    }
+  ],
+  "excipients": [
+    {
+      "name": "Aluminum Monostearate USP",
+      "cas": "7047-84-9 / 555-35-1",
+      "hs": "2915.70",
+      "note": "Chapter 29 - Stearic acid salts"
+    },
+    {
+      "name": "Ascorbyl Palmitate BP",
+      "cas": "137-66-6",
+      "hs": "2936.27",
+      "note": "Chapter 29 - Vitamin C derivatives"
+    },
+    {
+      "name": "Bentonite USP",
+      "cas": "1302-78-9",
+      "hs": "2508.10",
+      "note": "Chapter 25 - Natural clays"
+    },
+    {
+      "name": "Benzyl Acetone",
+      "cas": "2550-26-7",
+      "hs": "2914.39",
+      "note": "Chapter 29 - Ketones"
+    },
+    {
+      "name": "Benzyl Alcohol BP/EP",
+      "cas": "100-51-6",
+      "hs": "2906.21",
+      "note": "Chapter 29 - Aromatic alcohols"
+    },
+    {
+      "name": "Betadex Sulfobutyl ether Sodium (BP)",
+      "cas": "182410-00-0",
+      "hs": "2940.00",
+      "note": "Chapter 29 - Modified cyclodextrin"
+    },
+    {
+      "name": "Butylated Hydroxyanisole (BHA)",
+      "cas": "25013-16-5",
+      "hs": "2909.50",
+      "note": "Chapter 29 - Antioxidant ethers"
+    },
+    {
+      "name": "Butylated Hydroxytoluene (BHT)",
+      "cas": "128-37-0",
+      "hs": "2907.19",
+      "note": "Chapter 29 - Phenols"
+    },
+    {
+      "name": "Calcium CMC (Carboxymethyl Cellulose Calcium)",
+      "cas": "9050-04-8",
+      "hs": "3912.31",
+      "note": "Chapter 39 - Cellulose ethers"
+    },
+    {
+      "name": "Calcium Hydroxide",
+      "cas": "1305-62-0",
+      "hs": "2825.90",
+      "note": "Chapter 28 - Inorganic bases"
+    },
+    {
+      "name": "Calcium Stearate",
+      "cas": "1592-23-0",
+      "hs": "2915.70",
+      "note": "Chapter 29 - Stearic acid salts"
+    },
+    {
+      "name": "Calcium Sulphate Dihydrate",
+      "cas": "10101-41-4",
+      "hs": "2833.29",
+      "note": "Chapter 28 - Sulphates"
+    },
+    {
+      "name": "Carbomer 934/940/971/974/980 USP",
+      "cas": "9003-01-4",
+      "hs": "3906.90",
+      "note": "Chapter 39 - Acrylic polymers"
+    },
+    {
+      "name": "Castor Oil BP",
+      "cas": "8001-79-4",
+      "hs": "1515.30",
+      "note": "Chapter 15 - Fixed vegetable oils"
+    },
+    {
+      "name": "Chitosan",
+      "cas": "9012-76-4",
+      "hs": "3913.90",
+      "note": "Chapter 39 - Natural polymers"
+    },
+    {
+      "name": "Chlorobutanol Hemihydrate",
+      "cas": "57-15-8",
+      "hs": "2905.59",
+      "note": "Chapter 29 - Halogenated alcohols"
+    },
+    {
+      "name": "Colloidal Silicon Dioxide USP, NF",
+      "cas": "7631-86-9 / 112945-52-5",
+      "hs": "2811.22",
+      "note": "Chapter 28 - Silicon dioxide"
+    },
+    {
+      "name": "Croscarmellose Sodium BP/USP",
+      "cas": "74811-65-7",
+      "hs": "3912.31",
+      "note": "Chapter 39 - Crosslinked CMC"
+    },
+    {
+      "name": "Copovidone BP/USP",
+      "cas": "25086-89-9",
+      "hs": "3905.90",
+      "note": "Chapter 39 - Vinyl polymers"
+    },
+    {
+      "name": "Crospovidone XL, XL-10 BP/USP",
+      "cas": "9003-39-8",
+      "hs": "3905.90",
+      "note": "Chapter 39 - Crosslinked PVP"
+    },
+    {
+      "name": "Cyclohexanone",
+      "cas": "108-94-1",
+      "hs": "2914.22",
+      "note": "Chapter 29 - Cyclohexanone"
+    },
+    {
+      "name": "Cyclomethicone",
+      "cas": "541-02-6 / 556-67-2",
+      "hs": "3910.00",
+      "note": "Chapter 39 - Silicones"
+    },
+    {
+      "name": "Dextrin",
+      "cas": "9004-53-9",
+      "hs": "3505.10",
+      "note": "Chapter 35 - Modified starches"
+    },
+    {
+      "name": "Diethyl Phthalate",
+      "cas": "84-66-2",
+      "hs": "2917.34",
+      "note": "Chapter 29 - Phthalates"
+    },
+    {
+      "name": "Dimethicone",
+      "cas": "9006-65-9 / 63148-62-9",
+      "hs": "3910.00",
+      "note": "Chapter 39 - Silicones"
+    },
+    {
+      "name": "Dried Calcium Sulphate",
+      "cas": "7778-18-9",
+      "hs": "2833.29",
+      "note": "Chapter 28 - Sulphates"
+    },
+    {
+      "name": "Ethyl Oleate",
+      "cas": "111-62-6",
+      "hs": "2916.15",
+      "note": "Chapter 29 - Unsaturated fatty acid esters"
+    },
+    {
+      "name": "Glyceryl Behenate",
+      "cas": "77538-19-3 / 91052-55-0",
+      "hs": "2915.90",
+      "note": "Chapter 29 - Fatty acid esters"
+    },
+    {
+      "name": "Glyceryl Mono-and Distearate",
+      "cas": "31566-31-1 / 1323-83-7",
+      "hs": "2915.70",
+      "note": "Chapter 29 - Glycerol esters"
+    },
+    {
+      "name": "HPC BP",
+      "cas": "9004-64-2",
+      "hs": "3912.39",
+      "note": "Chapter 39 - Cellulose ethers"
+    },
+    {
+      "name": "HPMC 5/15/50 cps BP",
+      "cas": "9004-65-3",
+      "hs": "3912.39",
+      "note": "Chapter 39 - Hypromellose"
+    },
+    {
+      "name": "Hydrated Calcium Silicate",
+      "cas": "1344-95-2",
+      "hs": "2839.90",
+      "note": "Chapter 28 - Silicates"
+    },
+    {
+      "name": "Hydrogenated Palm Glycerides",
+      "cas": "91744-66-0",
+      "hs": "1516.20",
+      "note": "Chapter 15 - Hydrogenated oils"
+    },
+    {
+      "name": "Hydrogenated Castor Oil",
+      "cas": "8001-78-3",
+      "hs": "1516.20",
+      "note": "Chapter 15 - Hydrogenated oils"
+    },
+    {
+      "name": "Hydrogenated Soybean Oil",
+      "cas": "8016-70-4",
+      "hs": "1516.20",
+      "note": "Chapter 15 - Hydrogenated oils"
+    },
+    {
+      "name": "Hydrogenated Vegetable Oil",
+      "cas": "68334-28-1",
+      "hs": "1516.20",
+      "note": "Chapter 15 - Hydrogenated oils"
+    },
+    {
+      "name": "Hydroxypropyl Betadex USP, NF, EP",
+      "cas": "128446-35-5",
+      "hs": "2940.00",
+      "note": "Chapter 29 - Modified sugars"
+    },
+    {
+      "name": "Hypromellose Acetate Succinate (HPMCAS)",
+      "cas": "71138-97-1",
+      "hs": "3912.39",
+      "note": "Chapter 39 - Cellulose esters"
+    },
+    {
+      "name": "Hexylene Glycol USP",
+      "cas": "107-41-5",
+      "hs": "2905.39",
+      "note": "Chapter 29 - Diols"
+    },
+    {
+      "name": "Hypromellose Phthalate (HPMCP)",
+      "cas": "9050-31-1",
+      "hs": "3912.39",
+      "note": "Chapter 39 - Cellulose esters"
+    },
+    {
+      "name": "Kaolin Heavy",
+      "cas": "1332-58-7",
+      "hs": "2507.00",
+      "note": "Chapter 25 - Kaolin"
+    },
+    {
+      "name": "Kaolin Light",
+      "cas": "1332-58-7",
+      "hs": "2507.00",
+      "note": "Chapter 25 - Kaolin"
+    },
+    {
+      "name": "Lecithin (Liquid/Powder)",
+      "cas": "8002-43-5",
+      "hs": "2923.20",
+      "note": "Chapter 29 - Lecithins"
+    },
+    {
+      "name": "LHPC 11/22",
+      "cas": "9004-64-2",
+      "hs": "3912.39",
+      "note": "Chapter 39 - Low-substituted HPC"
+    },
+    {
+      "name": "Mannitol BP (Powder)",
+      "cas": "69-65-8",
+      "hs": "2905.43",
+      "note": "Chapter 29 - Sugar alcohols"
+    },
+    {
+      "name": "Mannitol (Spray dried) BP DC Grade",
+      "cas": "69-65-8",
+      "hs": "2905.43",
+      "note": "Chapter 29 - Sugar alcohols"
+    },
+    {
+      "name": "L-Malic Acid",
+      "cas": "97-67-6 / 6915-15-7",
+      "hs": "2918.19",
+      "note": "Chapter 29 - Carboxylic acids"
+    },
+    {
+      "name": "Microcrystalline Cellulose (various grades)",
+      "cas": "9004-34-6",
+      "hs": "3912.90",
+      "note": "Chapter 39 - Cellulose derivatives"
+    },
+    {
+      "name": "Magnesium Oxide",
+      "cas": "1309-48-4",
+      "hs": "2519.90",
+      "note": "Chapter 25 - Magnesia"
+    },
+    {
+      "name": "Magnesium Stearate BP",
+      "cas": "557-04-0",
+      "hs": "2915.70",
+      "note": "Chapter 29 - Stearic acid salts"
+    },
+    {
+      "name": "Medium-Chain Triglycerides (MCT)",
+      "cas": "73398-61-5 / 65381-09-1",
+      "hs": "1513.19",
+      "note": "Chapter 15 - Coconut/palm kernel oil fractions"
+    },
+    {
+      "name": "Meglumine",
+      "cas": "6284-40-8",
+      "hs": "2922.19",
+      "note": "Chapter 29 - Amino-alcohols"
+    },
+    {
+      "name": "Lactose Monohydrate (all milled grades)",
+      "cas": "64044-51-5 / 10039-26-6",
+      "hs": "1702.11",
+      "note": "Chapter 17 - Lactose"
+    },
+    {
+      "name": "Lactose (For DPI) as carrier",
+      "cas": "64044-51-5",
+      "hs": "1702.11",
+      "note": "Chapter 17 - Lactose (inhalation)"
+    },
+    {
+      "name": "Lactose (Granulated) DC grade (GR150)",
+      "cas": "64044-51-5",
+      "hs": "1702.11",
+      "note": "Chapter 17 - Lactose"
+    },
+    {
+      "name": "Lactose (Spray-Dried) DC grade (SD2L)",
+      "cas": "64044-51-5",
+      "hs": "1702.11",
+      "note": "Chapter 17 - Lactose"
+    },
+    {
+      "name": "Natural Aluminum Silicate",
+      "cas": "1327-36-2 / 1335-30-4",
+      "hs": "2508.10",
+      "note": "Chapter 25 - Clays"
+    },
+    {
+      "name": "Novimx SP – Customized Coating",
+      "cas": "Mixture",
+      "hs": "3208.90 / 3905.90",
+      "note": "Chapter 32/39 - Coating system"
+    },
+    {
+      "name": "Novomix – PVA & HPMC Based Ready Mix",
+      "cas": "Mixture",
+      "hs": "3905.90 / 3912.39",
+      "note": "Chapter 39 - Ready-mix coating"
+    },
+    {
+      "name": "Para Cresol",
+      "cas": "106-44-5",
+      "hs": "2907.12",
+      "note": "Chapter 29 - Cresols"
+    },
+    {
+      "name": "Partially Neutralized Polyacrylate",
+      "cas": "9003-04-7 / 25549-84-2",
+      "hs": "3906.90",
+      "note": "Chapter 39 - Acrylic polymers"
+    },
+    {
+      "name": "PEG-40 Hydrogenated Castor Oil",
+      "cas": "61788-85-0",
+      "hs": "3402.13",
+      "note": "Chapter 34 - Non-ionic surfactants"
+    },
+    {
+      "name": "PEG-60 Hydrogenated Castor Oil",
+      "cas": "61788-85-0",
+      "hs": "3402.13",
+      "note": "Chapter 34 - Non-ionic surfactants"
+    },
+    {
+      "name": "PEG-400/3350/4000/6000 BP",
+      "cas": "25322-68-3",
+      "hs": "3907.20",
+      "note": "Chapter 39 - Polyethers"
+    },
+    {
+      "name": "Sodium metabisulfite",
+      "cas": "7681-57-4",
+      "hs": "2832.10",
+      "note": "Chapter 28 - Sulphites"
+    },
+    {
+      "name": "Polyethylene Oxide",
+      "cas": "25322-68-3",
+      "hs": "3907.20",
+      "note": "Chapter 39 - Polyethers"
+    },
+    {
+      "name": "Polyvinyl Alcohol (PVA)",
+      "cas": "9002-89-5",
+      "hs": "3905.30",
+      "note": "Chapter 39 - Vinyl polymers"
+    },
+    {
+      "name": "Potassium Fluoride (KF)",
+      "cas": "7789-23-3",
+      "hs": "2826.19",
+      "note": "Chapter 28 - Fluorides"
+    },
+    {
+      "name": "Potato Starch BP",
+      "cas": "9005-25-8",
+      "hs": "1108.13",
+      "note": "Chapter 11 - Starches"
+    },
+    {
+      "name": "Povidone (K-25/30/90) (BP/EP/USP)",
+      "cas": "9003-39-8",
+      "hs": "3905.90",
+      "note": "Chapter 39 - Vinyl polymers (PVP)"
+    },
+    {
+      "name": "Precipitated Calcium Carbonate",
+      "cas": "471-34-1",
+      "hs": "2836.50",
+      "note": "Chapter 28 - Carbonates"
+    },
+    {
+      "name": "Purified Siliceous Earth",
+      "cas": "7631-86-9",
+      "hs": "2811.22",
+      "note": "Chapter 28 - Silicon dioxide"
+    },
+    {
+      "name": "Rosscoat L-30D-55 (Methacrylic Acid Co-polymer Type C)",
+      "cas": "25086-15-1 / 25212-88-8",
+      "hs": "3906.9",
+      "note": "Chapter 39 - Acrylic polymers (Eudragit type)"
+    },
+    {
+      "name": "Rosscoat L-100 (Methacrylic Acid Co-polymer Type A)",
+      "cas": "25086-15-1",
+      "hs": "3906.90",
+      "note": "Chapter 39 - Acrylic polymers"
+    },
+    {
+      "name": "Rosscoat L-100D (Methacrylic Acid Co-polymer Type C)",
+      "cas": "25086-15-1",
+      "hs": "3906.90",
+      "note": "Chapter 39 - Acrylic polymers"
+    },
+    {
+      "name": "Rosscoat S-100 (Methacrylic Acid Co-polymer Type C)",
+      "cas": "25086-15-1",
+      "hs": "3906.90",
+      "note": "Chapter 39 - Acrylic polymers"
+    },
+    {
+      "name": "Salcaprozate Sodium (SNAC)",
+      "cas": "203787-91-1",
+      "hs": "2922.49",
+      "note": "Chapter 29 - Amino-acids derivatives"
+    },
+    {
+      "name": "Sesamol",
+      "cas": "533-31-3",
+      "hs": "2932.99",
+      "note": "Chapter 29 - Heterocyclic compounds"
+    },
+    {
+      "name": "Silicon Dioxide",
+      "cas": "7631-86-9",
+      "hs": "2811.22",
+      "note": "Chapter 28 - Silicon dioxide"
+    },
+    {
+      "name": "Sodium Aluminum Silicate",
+      "cas": "1344-00-9",
+      "hs": "2842.10",
+      "note": "Chapter 28 - Complex silicates"
+    },
+    {
+      "name": "Sodium Bicarbonate USP/BP/EP Excipient grade",
+      "cas": "144-55-8",
+      "hs": "2836.30",
+      "note": "Chapter 28 - Carbonates"
+    },
+    {
+      "name": "Sodium Decanoate / Sodium Caprate",
+      "cas": "1002-62-6",
+      "hs": "2915.90",
+      "note": "Chapter 29 - Fatty acid salts"
+    },
+    {
+      "name": "Sodium Saccharin BP",
+      "cas": "128-44-9",
+      "hs": "2925.11",
+      "note": "Chapter 29 - Saccharin"
+    },
+    {
+      "name": "Sodium Starch Glycolate BP/USP",
+      "cas": "9063-38-1",
+      "hs": "3505.10",
+      "note": "Chapter 35 - Modified starches"
+    },
+    {
+      "name": "Sodium Stearyl Fumarate BP/USP",
+      "cas": "4070-80-8",
+      "hs": "2917.19",
+      "note": "Chapter 29 - Unsaturated acyclic acids"
+    },
+    {
+      "name": "Sorbitan Mono Stearate",
+      "cas": "1338-41-6",
+      "hs": "3402.13",
+      "note": "Chapter 34 - Non-ionic surfactants"
+    },
+    {
+      "name": "Starch BP (Maize/Potato)",
+      "cas": "9005-25-8",
+      "hs": "1108.12 / 1108.13",
+      "note": "Chapter 11 - Starches"
+    },
+    {
+      "name": "Stearic Acid BP",
+      "cas": "57-11-4",
+      "hs": "2915.70",
+      "note": "Chapter 29 - Saturated fatty acids"
+    },
+    {
+      "name": "Stevia",
+      "cas": "91722-21-3 / 57817-89-7",
+      "hs": "2938.90",
+      "note": "Chapter 29 - Glycosides"
+    },
+    {
+      "name": "Sucralose BP",
+      "cas": "56038-13-2",
+      "hs": "2940.00",
+      "note": "Chapter 29 - Modified sugars"
+    },
+    {
+      "name": "Talc BP (Purified) (Powder)",
+      "cas": "14807-96-6",
+      "hs": "2526.20",
+      "note": "Chapter 25 - Natural steatite/talc"
+    },
+    {
+      "name": "Titanium Dioxide BP",
+      "cas": "13463-67-7",
+      "hs": "2823.00",
+      "note": "Chapter 28 - Titanium oxides"
+    },
+    {
+      "name": "Triacetin",
+      "cas": "102-76-1",
+      "hs": "2915.39",
+      "note": "Chapter 29 - Acetic acid esters"
+    },
+    {
+      "name": "Triazole",
+      "cas": "288-88-0",
+      "hs": "2933.99",
+      "note": "Chapter 29 - Heterocyclic compounds"
+    },
+    {
+      "name": "Triethyl Citrate",
+      "cas": "77-93-0",
+      "hs": "2918.15",
+      "note": "Chapter 29 - Citric acid esters"
+    },
+    {
+      "name": "Zinc Carbonate",
+      "cas": "3486-35-9",
+      "hs": "2836.99",
+      "note": "Chapter 28 - Carbonates"
+    },
+    {
+      "name": "Zinc Oxide",
+      "cas": "1314-13-2",
+      "hs": "2817.00",
+      "note": "Chapter 28 - Zinc oxide"
+    },
+    {
+      "name": "Zinc Stearate",
+      "cas": "557-05-1",
+      "hs": "2915.70",
+      "note": "Chapter 29 - Stearic acid salts"
+    },
+    {
+      "name": "β-Cyclodextrin",
+      "cas": "7585-39-9",
+      "hs": "2940.00",
+      "note": "Chapter 29 - Cyclodextrins"
+    },
+    {
+      "name": "Hydroxypropyl beta-cyclodextrin",
+      "cas": "128446-35-5",
+      "hs": "2940.00",
+      "note": "Chapter 29 - Modified cyclodextrin"
+    },
+    {
+      "name": "Labrasol® (Surfactant, solubilizer)",
+      "cas": "67762-30-5 / Mixture",
+      "hs": "3402.13",
+      "note": "Chapter 34 - Non-ionic surfactants (polyoxylglycerides)"
+    },
+    {
+      "name": "Compritol® 888 ATO",
+      "cas": "77538-19-3 / 91052-55-0",
+      "hs": "2915.90",
+      "note": "Chapter 29 - Glyceryl Behenate"
+    },
+    {
+      "name": "Gelucire® (all grades)",
+      "cas": "Mixture",
+      "hs": "3402.13 / 1516.20",
+      "note": "Chapter 34/15 - Polyoxylglycerides / Hard fat"
+    },
+    {
+      "name": "Labrafil® (all grades)",
+      "cas": "Mixture",
+      "hs": "3402.13",
+      "note": "Chapter 34 - Polyoxylglycerides"
+    },
+    {
+      "name": "Capryol® (all grades)",
+      "cas": "Mixture",
+      "hs": "2915.90 / 3402.13",
+      "note": "Chapter 29/34 - Propylene glycol esters"
+    },
+    {
+      "name": "Labrafac™ (all grades)",
+      "cas": "73398-61-5",
+      "hs": "1513.19",
+      "note": "Chapter 15 - Medium-chain triglycerides"
+    },
+    {
+      "name": "Suppocire® (Suppository base)",
+      "cas": "Mixture",
+      "hs": "1516.20",
+      "note": "Chapter 15 - Hard fat / Glycerides"
+    },
+    {
+      "name": "Ovucire® (Vaginal ovule/pessary base)",
+      "cas": "Mixture",
+      "hs": "1516.20",
+      "note": "Chapter 15 - Hard fat base"
+    },
+    {
+      "name": "Precirol® ATO 5",
+      "cas": "1323-83-7 / 123-94-4",
+      "hs": "2915.70",
+      "note": "Chapter 29 - Glyceryl Distearate"
+    },
+    {
+      "name": "Carmellose Sodium USP/BP/EP (CMC-Na)",
+      "cas": "9004-32-4",
+      "hs": "3912.31",
+      "note": "Chapter 39 - Cellulose ethers (Sodium CMC)"
+    },
+    {
+      "name": "Sodium Alginate USP/EP",
+      "cas": "9005-38-3",
+      "hs": "3913.10",
+      "note": "Chapter 39 - Natural polymers (Alginate)"
+    },
+    {
+      "name": "Hyaluronic Acid EP",
+      "cas": "9004-61-9",
+      "hs": "3913.90",
+      "note": "Chapter 39 - Natural polymers"
+    },
+    {
+      "name": "Sodium Hyaluronate USP/EP",
+      "cas": "9067-32-7",
+      "hs": "3913.90",
+      "note": "Chapter 39 - Hyaluronate salt"
+    },
+    {
+      "name": "Sodium Acetylated Hyaluronate (Non-compendial)",
+      "cas": "N/A",
+      "hs": "3913.90",
+      "note": "Chapter 39 - Modified hyaluronate"
+    },
+    {
+      "name": "Poloxamer 188 USP/NF",
+      "cas": "9003-11-6",
+      "hs": "3907.20",
+      "note": "Chapter 39 - Polyethers (EO-PO block copolymer)"
+    },
+    {
+      "name": "Poloxamer 407 USP/NF",
+      "cas": "9003-11-6",
+      "hs": "3907.20",
+      "note": "Chapter 39 - Polyethers (EO-PO block copolymer)"
+    },
+    {
+      "name": "Dibasic Calcium Phosphate USP/NF (Anhydrous / Dihydrate)",
+      "cas": "7757-93-9 / 7789-77-7",
+      "hs": "2835.26",
+      "note": "Chapter 28 - Phosphates (Diluent/Filler)"
+    },
+    {
+      "name": "Sodium Phosphate Dibasic USP/NF",
+      "cas": "7558-79-4",
+      "hs": "2835.22",
+      "note": "Chapter 28 - Phosphates (Buffer)"
+    },
+    {
+      "name": "Trisodium Citrate Dihydrate USP/BP/EP",
+      "cas": "6132-04-3",
+      "hs": "2918.15",
+      "note": "Chapter 29 - Citric acid salts (Buffer/Sequestrant)"
+    },
+    {
+      "name": "Magnesium Hydroxide BP",
+      "cas": "1309-42-8",
+      "hs": "2816.10",
+      "note": "Chapter 28 - Inorganic bases (Antacid/pH adjuster)"
+    },
+    {
+      "name": "Cetrimide BP",
+      "cas": "8044-71-1",
+      "hs": "2923.90",
+      "note": "Chapter 29 - Quaternary ammonium compounds (Preservative)"
+    },
+    {
+      "name": "Povidone-Iodine BP/USP",
+      "cas": "25655-41-8",
+      "hs": "3004.90",
+      "note": "Chapter 30 - Iodophore antiseptic"
+    },
+    {
+      "name": "Zinc Acetate USP",
+      "cas": "5970-45-6",
+      "hs": "2915.29",
+      "note": "Chapter 29 - Acetic acid salts (Zinc source)"
+    },
+    {
+      "name": "Ferric Ammonium Citrate USP",
+      "cas": "1185-57-5",
+      "hs": "2918.15",
+      "note": "Chapter 29 - Citric acid salts (Iron source)"
+    },
+    {
+      "name": "Iron Protein Succinylate EP",
+      "cas": "N/A (complex)",
+      "hs": "3003.90 / 3004.90",
+      "note": "Chapter 30 - Iron protein complex"
+    }
+  ],
+  "nutra": [
+    {
+      "name": "Echinacea Purpurea Extract",
+      "cas": "90028-20-9",
+      "hs": "1302.19",
+      "note": "Botanical extract · Plant Extract"
+    },
+    {
+      "name": "Ginkgo Biloba Leaf Extract",
+      "cas": "90045-36-6",
+      "hs": "1302.19",
+      "note": "Botanical extract · Plant Extract"
+    },
+    {
+      "name": "Thymus vulgaris Extract",
+      "cas": "84929-51-1",
+      "hs": "1302.19",
+      "note": "Thyme extract · Plant Extract"
+    },
+    {
+      "name": "Matricaria Chamomilla Extract",
+      "cas": "84082-60-0",
+      "hs": "1302.19",
+      "note": "Chamomile extract · Plant Extract"
+    },
+    {
+      "name": "Rosmarinus officinalis Extract",
+      "cas": "84604-14-8",
+      "hs": "1302.19",
+      "note": "Rosemary extract · Plant Extract"
+    },
+    {
+      "name": "Aloe Vera Dry Extract",
+      "cas": "85507-69-3",
+      "hs": "1302.19",
+      "note": "Aloe extract · Plant Extract"
+    },
+    {
+      "name": "Mentha Piperita Extract",
+      "cas": "84082-70-2",
+      "hs": "1302.19",
+      "note": "Peppermint extract · Plant Extract"
+    },
+    {
+      "name": "Eucalyptus Globulus Leaf Extract",
+      "cas": "84625-32-1",
+      "hs": "1302.19",
+      "note": "Eucalyptus extract · Plant Extract"
+    },
+    {
+      "name": "Silybum Marianum Extract",
+      "cas": "84604-20-6",
+      "hs": "1302.19",
+      "note": "Milk thistle extract · Plant Extract"
+    },
+    {
+      "name": "Senna Alexandrina Extract",
+      "cas": "8013-11-4",
+      "hs": "1302.19",
+      "note": "Senna extract · Plant Extract"
+    },
+    {
+      "name": "Silymarin Extract USP",
+      "cas": "65666-07-1 (complex)",
+      "hs": "1302.19 / 2938.90",
+      "note": "Milk thistle flavonolignans · Plant Extract"
+    },
+    {
+      "name": "Rutin Trihydrate",
+      "cas": "153-18-4",
+      "hs": "2938.90",
+      "note": "Flavonoid glycoside · Plant Extract"
+    },
+    {
+      "name": "L-Alanine",
+      "cas": "56-41-7",
+      "hs": "2922.49",
+      "note": "Amino acid · Amino Acid"
+    },
+    {
+      "name": "L-Aspartic Acid",
+      "cas": "56-84-8",
+      "hs": "2922.49",
+      "note": "Amino acid · Amino Acid"
+    },
+    {
+      "name": "L-Glutamic Acid",
+      "cas": "56-86-0",
+      "hs": "2922.42",
+      "note": "Amino acid · Amino Acid"
+    },
+    {
+      "name": "L-Isoleucine",
+      "cas": "73-32-5",
+      "hs": "2922.49",
+      "note": "Essential amino acid · Amino Acid"
+    },
+    {
+      "name": "L-Leucine",
+      "cas": "61-90-5",
+      "hs": "2922.49",
+      "note": "Essential amino acid · Amino Acid"
+    },
+    {
+      "name": "L-Lysine Hydrochloride / L-Lysine HCl",
+      "cas": "657-27-2",
+      "hs": "2922.41",
+      "note": "Essential amino acid · Amino Acid"
+    },
+    {
+      "name": "L-Methionine",
+      "cas": "63-68-3",
+      "hs": "2930.40",
+      "note": "Essential amino acid (sulfur) · Amino Acid"
+    },
+    {
+      "name": "L-Phenylalanine",
+      "cas": "63-91-2",
+      "hs": "2922.49",
+      "note": "Essential amino acid · Amino Acid"
+    },
+    {
+      "name": "L-Threonine",
+      "cas": "72-19-5",
+      "hs": "2922.50",
+      "note": "Essential amino acid · Amino Acid"
+    },
+    {
+      "name": "L-Tryptophan",
+      "cas": "73-22-3",
+      "hs": "2933.99",
+      "note": "Essential amino acid · Amino Acid"
+    },
+    {
+      "name": "L-Glutamine",
+      "cas": "56-85-9",
+      "hs": "2924.19",
+      "note": "Amino acid · Amino Acid"
+    },
+    {
+      "name": "GABA (Gamma-Aminobutyric Acid)",
+      "cas": "56-12-2",
+      "hs": "2922.49",
+      "note": "Amino acid derivative · Amino Acid"
+    },
+    {
+      "name": "L-Valine",
+      "cas": "72-18-4",
+      "hs": "2922.49",
+      "note": "Essential amino acid · Amino Acid"
+    },
+    {
+      "name": "S-Carboxymethyl-L-Cysteine CEP/EP",
+      "cas": "638-23-3",
+      "hs": "2930.90",
+      "note": "Amino acid derivative (mucolytic) · Amino Acid"
+    },
+    {
+      "name": "Acetyltyrosine USP/EP",
+      "cas": "537-55-3",
+      "hs": "2924.29",
+      "note": "N-Acetyl amino acid · Amino Acid"
+    },
+    {
+      "name": "L-Cysteine Hydrochloride USP/EP",
+      "cas": "52-89-1 / 7048-04-6",
+      "hs": "2930.90",
+      "note": "Amino acid (sulfur) · Amino Acid"
+    },
+    {
+      "name": "L-Arginine L-Aspartate",
+      "cas": "7675-83-4",
+      "hs": "2922.49",
+      "note": "Amino acid salt · Amino Acid"
+    },
+    {
+      "name": "L-Ornithine L-Aspartate",
+      "cas": "3230-94-2",
+      "hs": "2922.49",
+      "note": "Amino acid salt · Amino Acid"
+    },
+    {
+      "name": "L-Citrulline",
+      "cas": "372-75-8",
+      "hs": "2924.19",
+      "note": "Amino acid · Amino Acid"
+    },
+    {
+      "name": "L-Theanine",
+      "cas": "3081-61-6",
+      "hs": "2922.49",
+      "note": "Amino acid (tea) · Amino Acid"
+    },
+    {
+      "name": "L-Glutathione",
+      "cas": "70-18-8",
+      "hs": "2930.90",
+      "note": "Tripeptide · Amino Acid"
+    },
+    {
+      "name": "Reduced Glutathione USP",
+      "cas": "70-18-8",
+      "hs": "2930.90",
+      "note": "Tripeptide · Amino Acid"
+    },
+    {
+      "name": "L-Carnosine",
+      "cas": "305-84-0",
+      "hs": "2933.99",
+      "note": "Dipeptide · Amino Acid"
+    },
+    {
+      "name": "L-Carnitine (Serial Products)",
+      "cas": "541-15-1",
+      "hs": "2923.90",
+      "note": "Amino acid derivative · Amino Acid"
+    },
+    {
+      "name": "Levocarnitine USP/EP",
+      "cas": "541-15-1",
+      "hs": "2923.90",
+      "note": "L-Carnitine · Amino Acid"
+    },
+    {
+      "name": "Creatine Monohydrate",
+      "cas": "6020-87-7",
+      "hs": "2925.29",
+      "note": "Amino acid derivative · Amino Acid"
+    },
+    {
+      "name": "L-Citrulline DL-Malate (1:1)(2:1)",
+      "cas": "54940-97-5 / 70796-17-7",
+      "hs": "2924.19",
+      "note": "Amino acid salt · Amino Acid"
+    },
+    {
+      "name": "N-Acetyl-DL-Leucine",
+      "cas": "99-15-0",
+      "hs": "2924.19",
+      "note": "N-Acetyl amino acid · Amino Acid"
+    },
+    {
+      "name": "N-Acetyl-DL-Methionine",
+      "cas": "1115-47-5",
+      "hs": "2930.90",
+      "note": "N-Acetyl amino acid · Amino Acid"
+    },
+    {
+      "name": "N-Acetyl-L-Methionine",
+      "cas": "65-82-7",
+      "hs": "2930.90",
+      "note": "N-Acetyl amino acid · Amino Acid"
+    },
+    {
+      "name": "N-Acetyl-L-Glutamine",
+      "cas": "2490-97-5",
+      "hs": "2924.19",
+      "note": "N-Acetyl amino acid · Amino Acid"
+    },
+    {
+      "name": "N-Acetyl-L-Glycine",
+      "cas": "543-24-8",
+      "hs": "2924.19",
+      "note": "N-Acetyl amino acid · Amino Acid"
+    },
+    {
+      "name": "N-Acetyl-L-Hydroxyproline",
+      "cas": "33996-33-7",
+      "hs": "2933.99",
+      "note": "N-Acetyl amino acid · Amino Acid"
+    },
+    {
+      "name": "N-Acetyl-L-Isoleucine",
+      "cas": "3077-46-1",
+      "hs": "2924.19",
+      "note": "N-Acetyl amino acid · Amino Acid"
+    },
+    {
+      "name": "N-Acetyl-L-Leucine",
+      "cas": "1188-21-2",
+      "hs": "2924.19",
+      "note": "N-Acetyl amino acid · Amino Acid"
+    },
+    {
+      "name": "N-Acetyl-L-Thioproline",
+      "cas": "N/A (specific salt)",
+      "hs": "2934.99",
+      "note": "N-Acetyl derivative · Amino Acid"
+    },
+    {
+      "name": "N-Acetyl-L-Valine",
+      "cas": "96-81-1",
+      "hs": "2924.19",
+      "note": "N-Acetyl amino acid · Amino Acid"
+    },
+    {
+      "name": "Acetylcysteine USP/BP/EP",
+      "cas": "616-91-1",
+      "hs": "2930.90",
+      "note": "N-Acetyl-L-cysteine (mucolytic) · Amino Acid"
+    },
+    {
+      "name": "epsilon-Polylysine",
+      "cas": "28211-04-3",
+      "hs": "2922.41",
+      "note": "Polymer of lysine · Amino Acid"
+    },
+    {
+      "name": "gamma-Polyglutamic Acid",
+      "cas": "25513-46-6",
+      "hs": "3913.90",
+      "note": "Polymer of glutamic acid · Amino Acid"
+    },
+    {
+      "name": "Collagen Peptide",
+      "cas": "N/A (hydrolysate)",
+      "hs": "3504.00 / 2106.90",
+      "note": "Protein hydrolysate · Amino Acid"
+    },
+    {
+      "name": "D-Ribose",
+      "cas": "50-69-1",
+      "hs": "2940.00",
+      "note": "Sugar (not amino acid, but related) · Amino Acid"
+    },
+    {
+      "name": "Myo-Inositol USP",
+      "cas": "87-89-8",
+      "hs": "2906.13",
+      "note": "Cyclitol / vitamin-like · Amino Acid"
+    },
+    {
+      "name": "Inositol Hexanicotinate BP",
+      "cas": "6556-11-2",
+      "hs": "2936.29",
+      "note": "Inositol ester · Amino Acid"
+    },
+    {
+      "name": "D-Chiro-Inositol (Non-compendial)",
+      "cas": "643-12-9",
+      "hs": "2906.13",
+      "note": "Inositol isomer · Amino Acid"
+    },
+    {
+      "name": "Scyllo-Inositol (Non-compendial)",
+      "cas": "488-59-5",
+      "hs": "2906.13",
+      "note": "Inositol isomer · Amino Acid"
+    },
+    {
+      "name": "D-Glucuronolactone USP",
+      "cas": "32449-92-6",
+      "hs": "2932.20",
+      "note": "Sugar acid lactone · Amino Acid"
+    },
+    {
+      "name": "Cholecalciferol USP/BP/EP",
+      "cas": "67-97-0",
+      "hs": "2936.29",
+      "note": "Vitamin D3 · Vitamin"
+    },
+    {
+      "name": "Vitamin E Concentrate USP",
+      "cas": "10191-41-0 (α-tocopherol)",
+      "hs": "2936.28",
+      "note": "Vitamin E · Vitamin"
+    },
+    {
+      "name": "Ascorbic Acid USP/BP/EP",
+      "cas": "50-81-7",
+      "hs": "2936.27",
+      "note": "Vitamin C · Vitamin"
+    },
+    {
+      "name": "Calcium Folinate USP/EP",
+      "cas": "1492-18-8",
+      "hs": "2936.29",
+      "note": "Folinic acid (Vitamin B9 form) · Vitamin"
+    },
+    {
+      "name": "Mecobalamin JP/IP",
+      "cas": "13422-55-4",
+      "hs": "2936.26",
+      "note": "Methylcobalamin (Vitamin B12) · Vitamin"
+    },
+    {
+      "name": "Alpha Tocopherol USP",
+      "cas": "59-02-9",
+      "hs": "2936.28",
+      "note": "Vitamin E (natural) · Vitamin"
+    },
+    {
+      "name": "Alpha Tocopheryl Acetate USP",
+      "cas": "7695-91-2",
+      "hs": "2936.28",
+      "note": "Vitamin E acetate · Vitamin"
+    },
+    {
+      "name": "Ubiquinone USP",
+      "cas": "303-98-0",
+      "hs": "2914.69",
+      "note": "Coenzyme Q10 · Vitamin"
+    },
+    {
+      "name": "Melatonin",
+      "cas": "73-31-4",
+      "hs": "2939.80",
+      "note": "Hormone / sleep aid (related) · Vitamin"
+    },
+    {
+      "name": "5-HTP",
+      "cas": "56-69-9",
+      "hs": "2939.80",
+      "note": "5-Hydroxytryptophan · Vitamin"
+    },
+    {
+      "name": "Resveratrol",
+      "cas": "501-36-0",
+      "hs": "2907.29",
+      "note": "Polyphenol (nutraceutical) · Vitamin"
+    },
+    {
+      "name": "Alpha Lipoic Acid",
+      "cas": "1077-28-7",
+      "hs": "2934.99",
+      "note": "Antioxidant · Vitamin"
+    },
+    {
+      "name": "Ferulic Acid",
+      "cas": "1135-24-6",
+      "hs": "2918.99",
+      "note": "Phenolic acid / antioxidant · Vitamin"
+    }
+  ],
+  "industrial": [
+    {
+      "name": "Magnesium Hydroxide BP",
+      "cas": "1309-42-8",
+      "hs": "2816.10",
+      "note": "Antacid / laxative · Inorganic Salt"
+    },
+    {
+      "name": "Zinc Acetate USP",
+      "cas": "5970-45-6",
+      "hs": "2915.29",
+      "note": "Zinc salt · Inorganic Salt"
+    },
+    {
+      "name": "Polaprezinc JP",
+      "cas": "107667-60-7",
+      "hs": "2933.99",
+      "note": "Zinc-carnosine complex · Inorganic Salt"
+    },
+    {
+      "name": "Ferric Ammonium Citrate USP",
+      "cas": "1185-57-5",
+      "hs": "2918.15",
+      "note": "Iron salt · Inorganic Salt"
+    },
+    {
+      "name": "Iron Protein Succinylate EP",
+      "cas": "N/A (complex)",
+      "hs": "3004.90 / 3003.90",
+      "note": "Iron complex · Inorganic Salt"
+    },
+    {
+      "name": "Calcium Carbonate BP",
+      "cas": "471-34-1",
+      "hs": "2836.50",
+      "note": "Calcium salt / antacid · Inorganic Salt"
+    },
+    {
+      "name": "Cetrimide BP",
+      "cas": "8044-71-1",
+      "hs": "2923.90",
+      "note": "Quaternary ammonium (antiseptic) · Inorganic Salt"
+    },
+    {
+      "name": "Povidone-Iodine BP/USP",
+      "cas": "25655-41-8",
+      "hs": "3004.90",
+      "note": "Iodine complex (antiseptic) · Inorganic Salt"
+    },
+    {
+      "name": "Sodium Bicarbonate USP/BP/EP API grade",
+      "cas": "144-55-8",
+      "hs": "2836.30",
+      "note": "Bicarbonate · Inorganic Salt"
+    },
+    {
+      "name": "Sodium Bicarbonate USP/BP/EP Food grade",
+      "cas": "144-55-8",
+      "hs": "2836.30",
+      "note": "Bicarbonate · Inorganic Salt"
+    },
+    {
+      "name": "Sodium Bicarbonate USP/BP/EP Feed grade",
+      "cas": "144-55-8",
+      "hs": "2836.30",
+      "note": "Bicarbonate · Inorganic Salt"
+    },
+    {
+      "name": "Dibasic Calcium Phosphate USP/NF",
+      "cas": "7757-93-9",
+      "hs": "2835.26",
+      "note": "Calcium phosphate · Inorganic Salt"
+    },
+    {
+      "name": "Sodium Phosphate Dibasic USP/NF",
+      "cas": "7558-79-4",
+      "hs": "2835.22",
+      "note": "Sodium phosphate · Inorganic Salt"
+    },
+    {
+      "name": "Trisodium Citrate Dihydrate USP/BP/EP",
+      "cas": "6132-04-3",
+      "hs": "2918.15",
+      "note": "Citrate salt · Inorganic Salt"
+    },
+    {
+      "name": "Sodium Alginate USP/EP",
+      "cas": "9005-38-3",
+      "hs": "3913.10",
+      "note": "Alginate (polysaccharide salt) · Inorganic Salt"
+    },
+    {
+      "name": "Sodium Hyaluronate USP/EP",
+      "cas": "9067-32-7",
+      "hs": "3913.90",
+      "note": "Hyaluronate salt · Inorganic Salt"
+    },
+    {
+      "name": "Hyaluronic Acid EP",
+      "cas": "9004-61-9",
+      "hs": "3913.90",
+      "note": "Polysaccharide · Inorganic Salt"
+    },
+    {
+      "name": "Sodium Acetylated Hyaluronate (Non-compendial)",
+      "cas": "N/A",
+      "hs": "3913.90",
+      "note": "Modified hyaluronate · Inorganic Salt"
+    },
+    {
+      "name": "Carmellose Sodium USP/BP/EP",
+      "cas": "9004-32-4",
+      "hs": "3912.31",
+      "note": "Cellulose derivative (CMC) · Inorganic Salt"
+    },
+    {
+      "name": "Medium Chain Triglycerides NF",
+      "cas": "73398-61-5",
+      "hs": "1517.90 / 3824.99",
+      "note": "Lipid · Inorganic Salt"
+    },
+    {
+      "name": "Glyceryl Monostearate USP/NF",
+      "cas": "31566-31-1",
+      "hs": "2915.70",
+      "note": "Emulsifier · Inorganic Salt"
+    },
+    {
+      "name": "Poloxamer 188 USP/NF or Poloxamer 407 USP/NF",
+      "cas": "9003-11-6",
+      "hs": "3907.20",
+      "note": "Polymer (excipient) · Inorganic Salt"
+    },
+    {
+      "name": "Polyvinyl Alcohol USP/NF",
+      "cas": "9002-89-5",
+      "hs": "3905.30",
+      "note": "Polymer (excipient) · Inorganic Salt"
+    },
+    {
+      "name": "Carbomer Homopolymer USP/NF",
+      "cas": "9003-01-4",
+      "hs": "3906.90",
+      "note": "Polymer (excipient) · Inorganic Salt"
+    }
+  ]
+}
